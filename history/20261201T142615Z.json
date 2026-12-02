@@ -1,0 +1,321 @@
+{
+ "ts": "20261201T142615Z",
+ "sections": [
+  {
+   "name": "OPERATION ABOLISH THE BUREAUCRACY",
+   "items": [
+    {
+     "label": "Lane 1 census (activities)",
+     "num": 27,
+     "den": 27
+    },
+    {
+     "label": "Lane 2 cost baseline",
+     "num": 1,
+     "den": 1
+    },
+    {
+     "label": "Lane 3 prototype built",
+     "num": 1,
+     "den": 1
+    },
+    {
+     "label": "Lane 3 integration",
+     "num": 0,
+     "den": 1
+    },
+    {
+     "label": "Lane 4 decomposition (ops)",
+     "num": 48,
+     "den": 48
+    },
+    {
+     "label": "Closure matrix currency",
+     "num": 287,
+     "den": 295
+    },
+    {
+     "label": "Instrumentation coverage (source classes)",
+     "num": 2,
+     "den": 9
+    },
+    {
+     "label": "Acceptance tests A-L run",
+     "num": 0,
+     "den": 12
+    }
+   ]
+  },
+  {
+   "name": "OPERATION STARVE THE GIANT",
+   "items": [
+    {
+     "label": "S1 harvest (files)",
+     "num": 74,
+     "den": 74
+    },
+    {
+     "label": "S1 language parity (vectors)",
+     "num": 500,
+     "den": 500
+    },
+    {
+     "label": "S1 live kernel test",
+     "num": 0,
+     "den": 1,
+     "note": "BLOCKED (sandbox)"
+    },
+    {
+     "label": "S2 residue classification",
+     "num": 13,
+     "den": 13,
+     "note": "HYPOTHESIS"
+    },
+    {
+     "label": "S3 embedding stack",
+     "num": 1,
+     "den": 1
+    },
+    {
+     "label": "S3 generative model acquisition",
+     "num": 0,
+     "den": 1
+    },
+    {
+     "label": "S3 provider verification (approx den)",
+     "num": 3,
+     "den": 20
+    },
+    {
+     "label": "S8 governance loop full RUN",
+     "num": 4,
+     "den": 7
+    },
+    {
+     "label": "Specialist model training",
+     "num": 0,
+     "den": 1
+    },
+    {
+     "label": "S4 router benchmarking",
+     "num": 0,
+     "den": 1
+    }
+   ]
+  },
+  {
+   "name": "PRESERVATION & RECOVERY",
+   "items": [
+    {
+     "label": "Snapshot verification (files equal)",
+     "num": 11205,
+     "den": 11205
+    },
+    {
+     "label": "Snapshot coverage",
+     "num": 12009,
+     "den": 13390
+    },
+    {
+     "label": "doggystyle recovery",
+     "num": 58,
+     "den": 66,
+     "note": "8 files still missing"
+    },
+    {
+     "label": "Gap reconciliation",
+     "num": 1381,
+     "den": 1381
+    },
+    {
+     "label": "Preservation gate implementation",
+     "num": 0,
+     "den": 1
+    },
+    {
+     "label": "Hypertimeline archive parts verified",
+     "num": 3,
+     "den": 3
+    },
+    {
+     "label": "Hypertimeline restoration verified",
+     "num": 0,
+     "den": 1,
+     "note": "RUNNING \u2014 UNKNOWN until receipt"
+    }
+   ]
+  },
+  {
+   "name": "OPERATION BABEL",
+   "items": [
+    {
+     "label": "Authority recovery (items)",
+     "num": 32,
+     "den": 32
+    },
+    {
+     "label": "Authority ratification",
+     "num": 7,
+     "den": 32
+    },
+    {
+     "label": "Implementation inventory (items)",
+     "num": 24,
+     "den": 24
+    },
+    {
+     "label": "Crosswalk coverage",
+     "num": 71,
+     "den": 89
+    },
+    {
+     "label": "Proven mappings",
+     "num": 20,
+     "den": 95
+    },
+    {
+     "label": "Ontology binding compliance",
+     "num": 0,
+     "den": 295
+    },
+    {
+     "label": "Production activation",
+     "num": 0,
+     "den": 1
+    }
+   ]
+  },
+  {
+   "name": "LUCIDOTA CORE",
+   "items": [
+    {
+     "label": "C1 recovery",
+     "num": 1,
+     "den": 1
+    },
+    {
+     "label": "C2 recovery",
+     "num": 1,
+     "den": 1
+    },
+    {
+     "label": "Boot verification",
+     "num": 1,
+     "den": 1,
+     "note": "PROVEN (live probe each checkpoint)"
+    },
+    {
+     "label": "VM recovery hook transitions tested",
+     "num": 4,
+     "den": 4
+    },
+    {
+     "label": "CLI compilation",
+     "num": 0,
+     "den": 1,
+     "note": "BLOCKED (crate sources)"
+    },
+    {
+     "label": "Native invocation path lucid<->luci2ota",
+     "num": 0,
+     "den": 1
+    },
+    {
+     "label": "Native chat route",
+     "num": 0,
+     "den": 1
+    }
+   ]
+  },
+  {
+   "name": "OPERATION SUN EATER",
+   "items": [
+    {
+     "label": "Phases landed/verified",
+     "num": 9,
+     "den": 10,
+     "note": "P9 parked on DR-3"
+    },
+    {
+     "label": "Assurance-capability link coverage",
+     "num": 170,
+     "den": 225,
+     "note": "75.6% per closure matrix"
+    },
+    {
+     "label": "Requirements verified-or-higher",
+     "num": 32,
+     "den": 225
+    },
+    {
+     "label": "Requirements UNKNOWN",
+     "num": 193,
+     "den": 225
+    },
+    {
+     "label": "Registry TEST-verified-or-higher",
+     "num": 203,
+     "den": 295
+    },
+    {
+     "label": "Production-grade (above INTEGRATION) verification",
+     "num": 0,
+     "den": 295
+    },
+    {
+     "label": "Validated closure receipts",
+     "num": 58,
+     "den": 750
+    }
+   ]
+  },
+  {
+   "name": "OPERATION CLOSURE (acceptance contracts satisfied)",
+   "items": [
+    {
+     "label": "Abolish the Bureaucracy",
+     "num": 0,
+     "den": 1
+    },
+    {
+     "label": "Starve the Giant",
+     "num": 0,
+     "den": 1,
+     "note": "UNKNOWN"
+    },
+    {
+     "label": "Babel",
+     "num": 0,
+     "den": 1
+    },
+    {
+     "label": "Sun Eater",
+     "num": 0,
+     "den": 1
+    }
+   ]
+  }
+ ],
+ "probes": {
+  "disk_total": 268417609728,
+  "disk_free": 104335511552,
+  "luci_verify": "proven",
+  "ledger_lines": 23164,
+  "ledger_last": "2026-12-01T14:24:03Z",
+  "registry_grades": {
+   "TEST-VERIFIED": 151,
+   "IMPLEMENTED": 58,
+   "SPECIFIED": 3,
+   "INTEGRATION-VERIFIED": 52,
+   "DISCOVERED": 31
+  },
+  "registry_total": 295,
+  "lucidota_core_dirty": 1
+ },
+ "zip": {
+  "name": "estate-checkpoint-20261201T142615Z.zip",
+  "bytes": 53413494,
+  "sha256": "0801deb690f5df1be3f19c79dcf6d66e1ba9e752044790eb8ece515e61ca6356",
+  "files": 2742
+ }
+}

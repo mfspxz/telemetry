@@ -1,0 +1,328 @@
+{
+ "ts": "20261201T235839Z",
+ "sections": [
+  {
+   "name": "OPERATION ABOLISH THE BUREAUCRACY",
+   "items": [
+    {
+     "label": "Lane 1 census (activities)",
+     "num": 27,
+     "den": 27
+    },
+    {
+     "label": "Lane 2 cost baseline",
+     "num": 1,
+     "den": 1
+    },
+    {
+     "label": "Lane 3 prototype built",
+     "num": 1,
+     "den": 1
+    },
+    {
+     "label": "Lane 3 integration",
+     "num": 0,
+     "den": 1
+    },
+    {
+     "label": "Lane 4 decomposition (ops)",
+     "num": 48,
+     "den": 48
+    },
+    {
+     "label": "Closure matrix currency",
+     "num": 287,
+     "den": 295
+    },
+    {
+     "label": "Instrumentation coverage (source classes)",
+     "num": 2,
+     "den": 9
+    },
+    {
+     "label": "Acceptance tests A-L run",
+     "num": 0,
+     "den": 12
+    }
+   ]
+  },
+  {
+   "name": "OPERATION STARVE THE GIANT",
+   "items": [
+    {
+     "label": "S1 harvest (files)",
+     "num": 74,
+     "den": 74
+    },
+    {
+     "label": "S1 language parity (vectors)",
+     "num": 500,
+     "den": 500
+    },
+    {
+     "label": "S1 live kernel test",
+     "num": 0,
+     "den": 1,
+     "note": "BLOCKED (sandbox)"
+    },
+    {
+     "label": "S2 residue classification",
+     "num": 13,
+     "den": 13,
+     "note": "HYPOTHESIS"
+    },
+    {
+     "label": "S3 embedding stack",
+     "num": 1,
+     "den": 1
+    },
+    {
+     "label": "S3 generative model acquisition",
+     "num": 0,
+     "den": 1
+    },
+    {
+     "label": "S3 provider verification (approx den)",
+     "num": 3,
+     "den": 20
+    },
+    {
+     "label": "S8 governance loop full RUN",
+     "num": 4,
+     "den": 7
+    },
+    {
+     "label": "Specialist model training",
+     "num": 0,
+     "den": 1
+    },
+    {
+     "label": "S4 router benchmarking",
+     "num": 0,
+     "den": 1
+    }
+   ]
+  },
+  {
+   "name": "PRESERVATION & RECOVERY",
+   "items": [
+    {
+     "label": "Snapshot verification (files equal)",
+     "num": 11205,
+     "den": 11205
+    },
+    {
+     "label": "Snapshot coverage",
+     "num": 12009,
+     "den": 13390
+    },
+    {
+     "label": "doggystyle recovery",
+     "num": 58,
+     "den": 66,
+     "note": "8 files still missing"
+    },
+    {
+     "label": "Gap reconciliation",
+     "num": 1381,
+     "den": 1381
+    },
+    {
+     "label": "Preservation gate implementation",
+     "num": 1,
+     "den": 1,
+     "note": "preservation-gate crate + pgate CLI built; 44/44 tests incl. E-1 regression (unprobed regenerability claim REFUSES) and silent-ledger refusal; wsig interop full census: 4717 verified / 1281 stale / 0 bad of 5998; integration points named, not activated"
+    },
+    {
+     "label": "Hypertimeline archive parts verified",
+     "num": 3,
+     "den": 3
+    },
+    {
+     "label": "Hypertimeline restoration verified",
+     "num": 1,
+     "den": 1,
+     "note": "Restored from Nov 30 Drive upload; integrity_check ok; bytes PROVEN identical to the upload; identity with final live DB at deletion UNKNOWN (graph_edges +167, no final-state signature)"
+    }
+   ]
+  },
+  {
+   "name": "OPERATION BABEL",
+   "items": [
+    {
+     "label": "Authority recovery (items)",
+     "num": 32,
+     "den": 32
+    },
+    {
+     "label": "Authority ratification",
+     "num": 9,
+     "den": 32,
+     "note": "Computed from babel/authority-register.jsonl by babel/ratification_count.py (latest record per item wins); do not hand-edit num. D2-D8 + observer strata RATIFIED 2026-12-01 under blanket go-ahead; onto-008 ratified as per-domain instance (dual status). Reconciliation: babel/RATIFICATION-ACCOUNTING-2026-12-01.md"
+    },
+    {
+     "label": "Implementation inventory (items)",
+     "num": 24,
+     "den": 24
+    },
+    {
+     "label": "Crosswalk coverage",
+     "num": 71,
+     "den": 89
+    },
+    {
+     "label": "Proven mappings",
+     "num": 36,
+     "den": 95,
+     "note": "Post-ratification re-grade 2026-12-01: PROVEN 36 / UNKNOWN 53 / DISPROVEN 6 over 95 crosswalk rows; 16 onto-008-bound rows rose on ratification"
+    },
+    {
+     "label": "Ontology binding compliance",
+     "num": 0,
+     "den": 295
+    },
+    {
+     "label": "Production activation",
+     "num": 0,
+     "den": 1
+    }
+   ]
+  },
+  {
+   "name": "LUCIDOTA CORE",
+   "items": [
+    {
+     "label": "C1 recovery",
+     "num": 1,
+     "den": 1
+    },
+    {
+     "label": "C2 recovery",
+     "num": 1,
+     "den": 1
+    },
+    {
+     "label": "Boot verification",
+     "num": 1,
+     "den": 1,
+     "note": "PROVEN (live probe each checkpoint)"
+    },
+    {
+     "label": "VM recovery hook transitions tested",
+     "num": 4,
+     "den": 4
+    },
+    {
+     "label": "CLI compilation",
+     "num": 1,
+     "den": 1,
+     "note": "PROVEN (live cargo build --offline each checkpoint)"
+    },
+    {
+     "label": "Native invocation path lucid<->luci2ota",
+     "num": 0,
+     "den": 1
+    },
+    {
+     "label": "Native chat route",
+     "num": 0,
+     "den": 1
+    }
+   ]
+  },
+  {
+   "name": "OPERATION SUN EATER",
+   "items": [
+    {
+     "label": "Phases landed/verified",
+     "num": 10,
+     "den": 10,
+     "note": "P9 landed 2026-12-01: DR-3 decided Option A (per-operator write roots); K13 UNKNOWN -> TEST-VERIFIED; assurance register UNKNOWN 159/225, TEST-VERIFIED 37/225"
+    },
+    {
+     "label": "Assurance-capability link coverage",
+     "num": 170,
+     "den": 225,
+     "note": "75.6% per closure matrix"
+    },
+    {
+     "label": "Requirements verified-or-higher",
+     "num": 63,
+     "den": 225,
+     "note": "TEST-VERIFIED 37 + INTEGRATION-VERIFIED 25 + SECURITY-VERIFIED 1 per live assurance register; corrected 2026-12-01 (Lane L grade reconciliation) \u2014 was 32 (tranche-1 snapshot)"
+    },
+    {
+     "label": "Requirements UNKNOWN",
+     "num": 159,
+     "den": 225,
+     "note": "Per live assurance register (225-row matrix); corrected 2026-12-01 (Lane L grade reconciliation) \u2014 was 193 (tranche-1 snapshot)"
+    },
+    {
+     "label": "Registry TEST-verified-or-higher",
+     "num": 203,
+     "den": 295
+    },
+    {
+     "label": "Production-grade (above INTEGRATION) verification",
+     "num": 0,
+     "den": 295
+    },
+    {
+     "label": "Validated closure receipts",
+     "num": 58,
+     "den": 750
+    }
+   ]
+  },
+  {
+   "name": "OPERATION CLOSURE (acceptance contracts satisfied)",
+   "items": [
+    {
+     "label": "Abolish the Bureaucracy",
+     "num": 0,
+     "den": 1
+    },
+    {
+     "label": "Starve the Giant",
+     "num": 0,
+     "den": 1,
+     "note": "UNKNOWN"
+    },
+    {
+     "label": "Babel",
+     "num": 0,
+     "den": 1
+    },
+    {
+     "label": "Sun Eater",
+     "num": 0,
+     "den": 1
+    }
+   ]
+  }
+ ],
+ "probes": {
+  "disk_total": 268417609728,
+  "disk_free": 87779311616,
+  "luci_verify": "proven",
+  "ledger_lines": 23279,
+  "ledger_last": "2026-12-01T23:57:53.864093+00:00",
+  "registry_grades": {
+   "TEST-VERIFIED": 151,
+   "IMPLEMENTED": 58,
+   "SPECIFIED": 3,
+   "INTEGRATION-VERIFIED": 52,
+   "DISCOVERED": 31
+  },
+  "registry_total": 295,
+  "lucidota_core_dirty": 1,
+  "cli_build": "ok"
+ },
+ "regressions": [],
+ "zip": {
+  "name": "estate-checkpoint-20261201T235839Z.zip",
+  "bytes": 212595163,
+  "sha256": "a853455ba10162f0f7f693c9c4f129d821dd22cceeac542fb74733fa6cbd9976",
+  "files": 7039
+ }
+}

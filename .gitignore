@@ -1,0 +1,6 @@
+# Generated checkpoint archives (~200 MB each) stay on disk, not in git.
+checkpoints/
+__pycache__/
+# Dashboards are generated output; the machine record is history/*.json
+# and the quoted samples live in REGRESSION-DIFF-SAMPLES.md.
+dashboard-*.md
